@@ -372,3 +372,43 @@ h2{font-size:clamp(34px,4.5vw,66px)}
 .final .start{font-size:clamp(24px,2.4vw,34px)}
 @media(max-width:900px){.hpills{grid-template-columns:1fr 1fr}.lostgrid,.three3{grid-template-columns:1fr}.inaction{padding:22px 16px}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.final .change,.steps.go li{animation:none}}
+/* v8: centered titles and the redesign's hero, in our look */
+.shead{text-align:center;max-width:920px;margin:0 auto clamp(36px,4.5vw,56px)}
+.eb{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 14px;color:var(--red);font-weight:700;font-size:14px;letter-spacing:.16em}
+.eb::before,.eb::after{content:"";width:44px;height:1px;background:currentColor;opacity:.6}
+.shead h2{font-size:clamp(34px,4.4vw,62px);line-height:1.04;white-space:normal!important}.shead h2 em{font-style:normal;display:block;color:var(--red)}
+.shead .lead{margin:16px auto 0;max-width:46em;font-size:clamp(18px,1.6vw,21px);color:var(--soft)}.shead .lead b{color:var(--red);font-weight:800}
+.inherit .shead .lead{color:var(--red);font-weight:700}
+.lost .shead h2,.watch .shead h2,.draw .shead h2,.final .shead h2{color:#fff}
+.lost .shead h2 em,.watch .shead h2 em,.draw .shead h2 em,.final .shead h2 em{color:var(--gold)}
+.lost .eb,.watch .eb,.draw .eb,.final .eb{color:#ff8a6e}
+.lost .shead .lead,.draw .shead .lead,.final .shead .lead{color:var(--gold);font-weight:700}.watch .shead .lead{color:#ffe3db}
+.cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:clamp(36px,4.5vw,56px)}
+.cta .btn.big{min-height:66px;padding:12px 48px;font:700 19px/1.2 var(--sans);letter-spacing:.04em;min-width:min(560px,100%)}
+.when2{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin:0;font-size:15px;letter-spacing:.06em;color:#fff}
+.when2 span{display:inline-flex;align-items:center;gap:8px}.when2 svg{width:20px;height:20px;color:var(--gold)}
+.hero2{padding:clamp(48px,6vw,84px) 0 clamp(64px,7vw,96px)}.hero2 .in.center{display:flex;flex-direction:column;align-items:center}
+.hero2 .in.center>*{order:0}
+.hero2 .lock{justify-content:center;text-align:left}
+.hero2 h1{font-size:clamp(36px,5.4vw,78px);line-height:1;max-width:15em;margin:8px auto 0}
+.hero2 .sub{max-width:44em;margin:22px auto 32px;font-size:clamp(18px,1.7vw,22px);color:#ffe3db}
+.hv{max-width:920px;width:100%;margin:0 auto}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:1000px;margin:36px auto 0}
+.pillars li{padding:6px 20px;text-align:center}.pillars li+li{border-left:1px solid rgba(255,255,255,.22)}
+.pillars svg{width:38px;height:38px;color:#fff;margin:0 auto 8px;display:block}.pillars h3{font:700 19px/1.2 var(--sans);letter-spacing:.06em;color:var(--gold)}.pillars p{margin-top:6px;font-size:16px;color:#ffe3db;line-height:1.45}
+.reserve{background:var(--g-dawn)}
+.regcard.wide3{max-width:880px;margin:0 auto;padding:clamp(24px,3vw,40px);box-shadow:0 40px 80px -40px rgba(90,6,16,.55)}
+.regcard.wide3 .ch{text-align:center}.wide3 .opts{grid-template-columns:repeat(3,1fr)}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:26px}
+.badges li{padding:8px 16px;border-radius:99px;background:#fff;border:1px solid #f0d6cb;font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--wine)}
+.trio2.c{justify-content:center;margin:26px auto 0}.beny.c{text-align:center;margin-top:28px}
+.after2{text-align:center;max-width:820px;margin:16px auto 0;font-size:clamp(18px,1.6vw,20px);color:#ffe3db}
+.accs.c,.faq.c{margin-inline:auto}
+.you{background:linear-gradient(240deg,#fbf7f4 40%,#fff 100%)}
+.yougrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:stretch}
+.forh{font:700 22px/1.2 var(--sans);color:var(--red);margin-bottom:6px}.yougrid .collage{border-radius:24px;overflow:hidden;min-height:520px}
+.draw{text-align:left}.drawsplit{align-items:center}.draw .shead{text-align:center}
+.final .in{margin-top:-250px}.final .shead{margin-bottom:32px}
+@media(max-width:1100px){.pillars{grid-template-columns:1fr 1fr;gap:22px 0}.pillars li:nth-child(3){border-left:0}}
+@media(max-width:900px){.wide3 .opts,.yougrid{grid-template-columns:1fr}.yougrid .collage{min-height:380px;order:-1}
+.pillars li{padding:6px 10px}.pillars p{font-size:15px}.cta .btn.big{min-width:0;width:100%;font-size:17px;padding:12px 18px}.shead h2{font-size:clamp(30px,8vw,44px)}.final .in{margin-top:-90px}}
