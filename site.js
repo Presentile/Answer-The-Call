@@ -310,3 +310,10 @@ showPage(); onScroll();
   const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { st.classList.add("go"); o.disconnect(); } }), { rootMargin: "0px 0px -25% 0px" });
   o.observe(st);
 })();
+// reveal the "what gets lost" pieces as they scroll in
+(() => {
+  const els = document.querySelectorAll(".rv");
+  if (!("IntersectionObserver" in window)) { els.forEach(e => e.classList.add("on")); return; }
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("on"); o.unobserve(e.target); } }), { rootMargin: "0px 0px -12% 0px" });
+  els.forEach(e => o.observe(e));
+})();
