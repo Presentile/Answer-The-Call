@@ -301,3 +301,12 @@ $("share").addEventListener("click", async e => {
 
 showPage(); onScroll();
 }
+
+// light the five steps one after another when they scroll into view
+(() => {
+  const st = document.querySelector(".steps");
+  if (!st) return;
+  if (!("IntersectionObserver" in window)) { st.classList.add("go"); return; }
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { st.classList.add("go"); o.disconnect(); } }), { rootMargin: "0px 0px -25% 0px" });
+  o.observe(st);
+})();
